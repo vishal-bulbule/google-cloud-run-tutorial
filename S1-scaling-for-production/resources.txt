@@ -1,0 +1,4 @@
+# S1 reuses ep04 service cafe-orders and ep12 job cafe-weather-ten (nothing new created except updates)
+run-service cafe-scale-orders us-central1
+ar-image us-central1-docker.pkg.dev/<project-id>/cafe/scale-weather us-central1
+run-job cafe-scale-weather us-central1

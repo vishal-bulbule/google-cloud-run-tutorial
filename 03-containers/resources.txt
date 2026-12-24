@@ -1,0 +1,2 @@
+# resources created by the ep03 demo (off screen)
+run-service cafe-broken us-central1

@@ -1,0 +1,7 @@
+run-service cafe-site-src us-central1
+run-service cafe-site-img us-central1
+ar-image us-central1-docker.pkg.dev/<project-id>/cafe/ep02-site us-central1
+# source deploy also writes an image to the cloud-run-source-deploy repo
+run-service cafe-site-src us-central1
+ar-image us-central1-docker.pkg.dev/<project-id>/cafe/ep02-site us-central1
+run-service cafe-site-img us-central1

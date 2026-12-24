@@ -1,0 +1,14 @@
+# 3) Distroless: no shell, no package manager, just Python and our app (smallest attack surface)
+FROM python:3.11-slim AS build
+WORKDIR /app
+COPY requirements.txt .
+RUN pip install --no-cache-dir --target=/deps -r requirements.txt
+COPY . .
+
+FROM gcr.io/distroless/python3-debian12
+WORKDIR /app
+COPY --from=build /deps /deps
+COPY --from=build /app /app
+ENV PYTHONPATH=/deps
+# no shell here, so Python itself reads $PORT and starts gunicorn
+CMD ["-c", "import os, sys; from gunicorn.app.wsgiapp import run; sys.argv = ['gunicorn', '--bind', ':' + os.environ.get('PORT', '8080'), '--threads', '8', 'app:app']; run()"]

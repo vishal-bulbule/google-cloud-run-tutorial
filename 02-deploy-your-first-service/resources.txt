@@ -1,0 +1,2 @@
+run-service techtrapture-cafe us-central1
+run-service techtrapture-cafe-image us-central1

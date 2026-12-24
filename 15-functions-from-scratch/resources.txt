@@ -1,0 +1,14 @@
+# resources created by the ep15 (from-scratch) demo, off screen
+bucket <project-id>-menu-photos -
+run-service cafe-photo-thumbs us-central1
+eventarc menu-photo-uploaded us-central1
+iam-binding	roles/pubsub.publisher -> service-<project-number>@gs-project-accounts.iam.gserviceaccount.com	<project-id>	(already granted 2026-11-18 for the first ep15 take; shared, never remove here)
+# source deploy also writes an image to the cloud-run-source-deploy repo
+bucket <project-id>-menu-photos -
+run-service cafe-photo-thumbs us-central1
+bucket <project-id>-menu-photos -
+run-service cafe-photo-thumbs us-central1
+eventarc menu-photo-uploaded us-central1
+bucket <project-id>-menu-photos -
+run-service cafe-photo-thumbs us-central1
+eventarc menu-photo-uploaded us-central1

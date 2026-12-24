@@ -1,0 +1,3 @@
+# resources created by the ep10 demo (off screen)
+vm cafe-inventory us-central1-a
+run-service cafe-stock us-central1

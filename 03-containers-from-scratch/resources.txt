@@ -1,0 +1,13 @@
+ar-image cafe/ep03-full us-central1
+ar-image cafe/ep03-slim us-central1
+ar-image cafe/ep03-distroless us-central1
+ar-image cafe/ep03-broken us-central1
+run-service cafe-slim us-central1
+run-service cafe-port-broken us-central1
+# cafe-port-broken fails on purpose (the lesson)
+ar-image us-central1-docker.pkg.dev/<project-id>/cafe/ep03-full us-central1
+ar-image us-central1-docker.pkg.dev/<project-id>/cafe/ep03-slim us-central1
+ar-image us-central1-docker.pkg.dev/<project-id>/cafe/ep03-distroless us-central1
+run-service cafe-slim us-central1
+ar-image us-central1-docker.pkg.dev/<project-id>/cafe/ep03-broken us-central1
+run-service cafe-port-broken us-central1

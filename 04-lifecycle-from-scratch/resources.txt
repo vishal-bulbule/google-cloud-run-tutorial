@@ -1,0 +1,6 @@
+run-service cafe-orders-lc us-central1
+# source deploy also writes an image to the cloud-run-source-deploy repo
+run-service cafe-orders-lc us-central1
+run-service cafe-orders-lc us-central1
+run-service cafe-orders-lc us-central1
+run-service cafe-orders-lc us-central1

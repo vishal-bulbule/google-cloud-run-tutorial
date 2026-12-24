@@ -1,0 +1,7 @@
+# resources created by the ep16 (from-scratch) demo, off screen
+run-service cafe-menu-gpu europe-west1
+ar-image us-central1-docker.pkg.dev/<project-id>/cafe/menu-writer-fs us-central1
+ar-image us-central1-docker.pkg.dev/<project-id>/cafe/menu-writer-fs us-central1
+run-service cafe-menu-gpu europe-west1
+ar-image us-central1-docker.pkg.dev/<project-id>/cafe/menu-writer-fs us-central1
+run-service cafe-menu-gpu europe-west1

@@ -1,0 +1,5 @@
+# resources created by the ep15 demo (off screen)
+bucket <project-id>-cafe-menu -
+run-service cafe-thumbnails us-central1
+iam-binding	roles/pubsub.publisher -> service-<project-number>@gs-project-accounts.iam.gserviceaccount.com	<project-id>	(added 2026-11-18 for Eventarc GCS trigger; remove only if no other GCS triggers need it)
+eventarc menu-photos us-central1

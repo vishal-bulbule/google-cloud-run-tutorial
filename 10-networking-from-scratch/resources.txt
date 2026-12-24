@@ -1,0 +1,6 @@
+# resources created by the ep10 (from-scratch) demo, off screen
+vm cafe-stock-vm us-central1-a
+run-service cafe-stock-site us-central1
+# source deploy also writes an image to the cloud-run-source-deploy repo
+vm cafe-stock-vm us-central1-a
+run-service cafe-stock-site us-central1

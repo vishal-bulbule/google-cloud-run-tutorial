@@ -1,0 +1,5 @@
+# Build any of our Dockerfiles:  gcloud builds submit --config cloudbuild.yaml --substitutions _DOCKERFILE=Dockerfile.slim,_IMAGE=<image> .
+steps:
+  - name: gcr.io/cloud-builders/docker
+    args: ["build", "-f", "${_DOCKERFILE}", "-t", "${_IMAGE}", "."]
+images: ["${_IMAGE}"]

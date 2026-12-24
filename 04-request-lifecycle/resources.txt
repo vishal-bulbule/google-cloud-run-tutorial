@@ -1,0 +1,5 @@
+# resources created by the ep04 demo (off screen)
+run-service cafe-orders us-central1
+run-service cafe-orders us-central1
+run-service cafe-orders us-central1
+run-service cafe-orders us-central1

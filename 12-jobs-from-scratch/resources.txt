@@ -1,0 +1,13 @@
+# resources created by the ep12 (from-scratch) demo, off screen
+bucket <project-id>-weather-reports -
+run-job cafe-weather-fs-1task us-central1
+run-job cafe-weather-fs-10tasks us-central1
+ar-image us-central1-docker.pkg.dev/<project-id>/cafe/weather-fs us-central1   (repo cafe already exists, shared with S1; teardown.sh does not delete images)
+ar-image us-central1-docker.pkg.dev/<project-id>/cafe/weather-fs us-central1
+bucket <project-id>-weather-reports -
+run-job cafe-weather-fs-1task us-central1
+run-job cafe-weather-fs-10tasks us-central1
+ar-image us-central1-docker.pkg.dev/<project-id>/cafe/weather-fs us-central1
+bucket <project-id>-weather-reports -
+run-job cafe-weather-fs-1task us-central1
+run-job cafe-weather-fs-10tasks us-central1

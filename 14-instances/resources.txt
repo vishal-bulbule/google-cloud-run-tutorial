@@ -1,0 +1,8 @@
+# resources created by the ep14 demo (off screen)
+run-instance cafe-probe us-east4   (probe 2026-11-18: deployed, then STOPPED; us-central1 attempt failed with capacity exhausted, left nothing)
+run-instance cafe-tracker-x us-east4   (exploration 2026-11-18)
+run-instance cafe-tracker us-east4
+run-instance cafe-tracker us-east4
+run-instance cafe-tracker us-east4
+run-instance cafe-tracker us-east4   (failed ep14 takes 2026-11-18; stopped)
+run-instance order-tracker us-east4

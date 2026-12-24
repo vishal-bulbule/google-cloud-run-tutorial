@@ -1,0 +1,5 @@
+# resources created by the ep14 (from-scratch) demo, off screen
+run-instance order-desk us-east4   (Preview; stopped off camera at the end of the take; `gcloud beta run instances delete` only after Vishal OKs teardown. teardown.sh has no run-instance kind yet)
+ar-image us-central1-docker.pkg.dev/<project-id>/cafe/tracker-fs us-central1
+ar-image us-central1-docker.pkg.dev/<project-id>/cafe/tracker-fs us-central1
+run-instance order-desk us-east4

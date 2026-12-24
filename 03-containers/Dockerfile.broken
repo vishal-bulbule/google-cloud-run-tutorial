@@ -1,0 +1,8 @@
+# The classic mistake: the port is hard-coded. Cloud Run tells the container to listen on $PORT (8080 by default),
+# but this app listens on 5000, so Cloud Run never sees it start.
+FROM python:3.12-slim
+WORKDIR /app
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+COPY . .
+CMD exec gunicorn --bind :5000 app:app

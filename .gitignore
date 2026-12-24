@@ -1,0 +1,23 @@
+# secrets — never commit
+.env
+.env.*
+*.pem
+*.p12
+*key*.json
+credentials*.json
+client_secret*.json
+token*.json
+*.tfstate
+*.tfstate.*
+# build / env
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.terraform/
+dist/
+build/
+.DS_Store
+# personal test media
+_test_photos/

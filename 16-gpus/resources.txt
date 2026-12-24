@@ -1,0 +1,2 @@
+# resources created by the ep16 demo (off screen)
+run-service cafe-menu-writer europe-west1

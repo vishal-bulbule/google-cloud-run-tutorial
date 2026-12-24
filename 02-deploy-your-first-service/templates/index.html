@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TechTrapture Café</title>
+  <style>
+    body { margin: 0; font-family: Georgia, serif; background: #fbf7f2; color: #3b2a20; }
+    header { background: #3b2a20; color: #fbf7f2; text-align: center; padding: 48px 16px; }
+    header h1 { margin: 0; font-size: 44px; }
+    header p { margin: 8px 0 0; font-size: 18px; opacity: .85; }
+    main { max-width: 760px; margin: 0 auto; padding: 32px 16px; }
+    h2 { border-bottom: 2px solid #c8a27a; padding-bottom: 6px; }
+    .item { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px dashed #d9c7b4; }
+    .item small { display: block; color: #8a6d57; }
+    .price { font-weight: bold; }
+    .info { display: flex; gap: 32px; flex-wrap: wrap; }
+    footer { text-align: center; font-size: 12px; color: #8a6d57; padding: 24px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>☕ TechTrapture Café</h1>
+    <p>Fresh coffee, served at cloud scale</p>
+  </header>
+  <main>
+    <h2>Today's menu</h2>
+    {% for item in menu %}
+    <div class="item">
+      <div>{{ item.name }}<small>{{ item.note }}</small></div>
+      <div class="price">${{ "%.2f"|format(item.price) }}</div>
+    </div>
+    {% endfor %}
+
+    <h2>Visit us</h2>
+    <div class="info">
+      <div><b>Opening hours</b><br>Mon–Fri 7am–7pm<br>Sat–Sun 8am–5pm</div>
+      <div><b>Contact</b><br>12 Cloud Street<br>hello@techtrapture-cafe.example</div>
+    </div>
+  </main>
+  <footer>TechTrapture Café · demo website</footer>
+</body>
+</html>

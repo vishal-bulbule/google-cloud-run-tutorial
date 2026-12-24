@@ -1,0 +1,9 @@
+run-service cafe-tour-site us-central1
+run-job cafe-tour-report us-central1
+ar-image us-central1-docker.pkg.dev/<project-id>/cafe/tour-site us-central1
+ar-image us-central1-docker.pkg.dev/<project-id>/cafe/tour-report us-central1
+ar-image us-central1-docker.pkg.dev/<project-id>/cafe/tour-site us-central1
+ar-image us-central1-docker.pkg.dev/<project-id>/cafe/tour-site us-central1
+ar-image us-central1-docker.pkg.dev/<project-id>/cafe/tour-report us-central1
+run-service cafe-tour-site us-central1
+run-job cafe-tour-report us-central1
